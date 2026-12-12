@@ -1,0 +1,13 @@
+Skin: ivorynavy   faces: 41 (36 base + 5 special)   pairs: 820
+min pair diff: 17.6   median: 49.1   (24x27 px greyscale, mean abs diff 0-255; base-only baseline min was 17.5)
+face fill #EFECE2   ink outline contrast vs fill: 12.9:1
+share of face-art pixels with contrast >= 1.5:1 against the fill (lower = more outline-dependent): min 0.52 (animal_panda), next special_key 0.55, special_wild 0.69
+Closest 8 pairs:
+   17.6  char_2 vs char_3
+   20.6  char_3 vs char_9
+   20.9  char_2 vs char_9
+   23.1  char_1 vs char_3
+   25.6  bam_2 vs special_key
+   25.7  dot_2 vs special_key
+   26.5  char_1 vs char_9
+   26.8  dragon_green vs fruit_strawberry

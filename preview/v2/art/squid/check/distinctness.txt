@@ -1,0 +1,19 @@
+Pairwise mean absolute greyscale difference (0-255) of each composited face, downscaled to 24x27 px.
+faces: 36  pairs: 630  min: 17.5  median: 48.6
+
+Closest 15 pairs (greyscale diff | colour diff):
+  17.5 |   22.0  char_2 vs char_3
+  20.4 |   19.7  char_3 vs char_9
+  20.7 |   27.5  char_2 vs char_9
+  22.8 |   25.4  char_1 vs char_3
+  26.2 |   27.2  char_1 vs char_9
+  26.5 |   38.2  dragon_green vs fruit_strawberry
+  27.0 |   28.6  dot_3 vs dot_5
+  27.0 |   27.7  dragon_red vs season_autumn
+  27.2 |   36.9  fruit_watermelon vs animal_fish
+  27.8 |   27.0  wind_east vs wind_south
+  27.9 |   26.1  wind_south vs wind_west
+  28.0 |   41.4  dragon_red vs dragon_green
+  28.1 |   38.5  dragon_green vs flower_plum
+  28.5 |   29.8  season_autumn vs fruit_strawberry
+  28.6 |   34.2  dragon_green vs animal_bunny

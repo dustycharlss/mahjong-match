@@ -1,0 +1,374 @@
+{
+ "frames": {
+  "face_special_bomb": {
+   "frame": {
+    "x": 294,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/face_special_bomb.png"
+  },
+  "face_special_wild": {
+   "frame": {
+    "x": 444,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/face_special_wild.png"
+  },
+  "face_special_wild_star": {
+   "frame": {
+    "x": 494,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/face_special_wild_star.png"
+  },
+  "face_special_key": {
+   "frame": {
+    "x": 344,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/face_special_key.png"
+  },
+  "face_special_slot_plus": {
+   "frame": {
+    "x": 394,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/face_special_slot_plus.png"
+  },
+  "tile_special_bomb": {
+   "frame": {
+    "x": 150,
+    "y": 98,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/tile_special_bomb.png"
+  },
+  "tile_special_wild": {
+   "frame": {
+    "x": 300,
+    "y": 98,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/tile_special_wild.png"
+  },
+  "tile_special_wild_star": {
+   "frame": {
+    "x": 350,
+    "y": 98,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/tile_special_wild_star.png"
+  },
+  "tile_special_key": {
+   "frame": {
+    "x": 200,
+    "y": 98,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/tile_special_key.png"
+  },
+  "tile_special_slot_plus": {
+   "frame": {
+    "x": 250,
+    "y": 98,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/tile_special_slot_plus.png"
+  },
+  "overlay_ice": {
+   "frame": {
+    "x": 544,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/overlay_ice.png"
+  },
+  "overlay_ice_cracked": {
+   "frame": {
+    "x": 594,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/overlay_ice_cracked.png"
+  },
+  "overlay_lock": {
+   "frame": {
+    "x": 0,
+    "y": 98,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/overlay_lock.png"
+  },
+  "overlay_lock_open": {
+   "frame": {
+    "x": 50,
+    "y": 98,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/overlay_lock_open.png"
+  },
+  "tile_back_hidden": {
+   "frame": {
+    "x": 100,
+    "y": 98,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/tile_back_hidden.png"
+  },
+  "fx_bomb_burst": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/fx_bomb_burst.png"
+  },
+  "fx_bomb_dust": {
+   "frame": {
+    "x": 98,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/fx_bomb_dust.png"
+  },
+  "fx_ice_shatter": {
+   "frame": {
+    "x": 196,
+    "y": 0,
+    "w": 96,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/special/fx_ice_shatter.png"
+  },
+  "icon_bomb": {
+   "frame": {
+    "x": 400,
+    "y": 98,
+    "w": 32,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/special/icon_bomb.png"
+  },
+  "icon_wild": {
+   "frame": {
+    "x": 570,
+    "y": 98,
+    "w": 32,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/special/icon_wild.png"
+  },
+  "icon_key": {
+   "frame": {
+    "x": 468,
+    "y": 98,
+    "w": 32,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/special/icon_key.png"
+  },
+  "icon_lock": {
+   "frame": {
+    "x": 502,
+    "y": 98,
+    "w": 32,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/special/icon_lock.png"
+  },
+  "icon_ice": {
+   "frame": {
+    "x": 434,
+    "y": 98,
+    "w": 32,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/special/icon_ice.png"
+  },
+  "icon_slot_plus": {
+   "frame": {
+    "x": 536,
+    "y": 98,
+    "w": 32,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/special/icon_slot_plus.png"
+  }
+ },
+ "meta": {
+  "image": "atlas_special@1x.png",
+  "scale": 1,
+  "size": {
+   "w": 642,
+   "h": 158
+  },
+  "format": "RGBA8888",
+  "note": "frame sizes in px; divide by scale for CSS px"
+ }
+}

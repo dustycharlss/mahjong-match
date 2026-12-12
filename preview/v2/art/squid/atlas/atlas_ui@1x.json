@@ -1,0 +1,504 @@
+{
+ "frames": {
+  "bg_pattern_tile": {
+   "frame": {
+    "x": 0,
+    "y": 382,
+    "w": 120,
+    "h": 120
+   },
+   "sourceSize": {
+    "w": 120,
+    "h": 120
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "tray_bar": {
+   "frame": {
+    "x": 122,
+    "y": 382,
+    "w": 348,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "tray_slot": {
+   "frame": {
+    "x": 330,
+    "y": 504,
+    "w": 44,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 44,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "booster_shuffle": {
+   "frame": {
+    "x": 66,
+    "y": 504,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "booster_shuffle_disabled": {
+   "frame": {
+    "x": 132,
+    "y": 504,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "booster_magnet": {
+   "frame": {
+    "x": 604,
+    "y": 382,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "booster_magnet_disabled": {
+   "frame": {
+    "x": 0,
+    "y": 504,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "booster_hint": {
+   "frame": {
+    "x": 472,
+    "y": 382,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "booster_hint_disabled": {
+   "frame": {
+    "x": 538,
+    "y": 382,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "booster_undo": {
+   "frame": {
+    "x": 198,
+    "y": 504,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "booster_undo_disabled": {
+   "frame": {
+    "x": 264,
+    "y": 504,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_blank": {
+   "frame": {
+    "x": 534,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_plus": {
+   "frame": {
+    "x": 562,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_1": {
+   "frame": {
+    "x": 282,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_2": {
+   "frame": {
+    "x": 310,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_3": {
+   "frame": {
+    "x": 338,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_4": {
+   "frame": {
+    "x": 366,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_5": {
+   "frame": {
+    "x": 394,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_6": {
+   "frame": {
+    "x": 422,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_7": {
+   "frame": {
+    "x": 450,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_8": {
+   "frame": {
+    "x": 478,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "badge_9": {
+   "frame": {
+    "x": 506,
+    "y": 630,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_back": {
+   "frame": {
+    "x": 630,
+    "y": 572,
+    "w": 48,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_menu": {
+   "frame": {
+    "x": 0,
+    "y": 630,
+    "w": 48,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_menu_dot": {
+   "frame": {
+    "x": 50,
+    "y": 630,
+    "w": 48,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "level_plate": {
+   "frame": {
+    "x": 100,
+    "y": 630,
+    "w": 180,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_green_blank": {
+   "frame": {
+    "x": 502,
+    "y": 504,
+    "w": 124,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_orange_blank": {
+   "frame": {
+    "x": 252,
+    "y": 572,
+    "w": 124,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_blue_blank": {
+   "frame": {
+    "x": 376,
+    "y": 504,
+    "w": 124,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_next": {
+   "frame": {
+    "x": 126,
+    "y": 572,
+    "w": 124,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_retry": {
+   "frame": {
+    "x": 504,
+    "y": 572,
+    "w": 124,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_home": {
+   "frame": {
+    "x": 0,
+    "y": 572,
+    "w": 124,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "btn_play": {
+   "frame": {
+    "x": 378,
+    "y": 572,
+    "w": 124,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "panel_win": {
+   "frame": {
+    "x": 302,
+    "y": 0,
+    "w": 300,
+    "h": 380
+   },
+   "sourceSize": {
+    "w": 300,
+    "h": 380
+   },
+   "rotated": false,
+   "trimmed": false
+  },
+  "panel_lose": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 380
+   },
+   "sourceSize": {
+    "w": 300,
+    "h": 380
+   },
+   "rotated": false,
+   "trimmed": false
+  }
+ },
+ "meta": {
+  "image": "atlas_ui@1x.png",
+  "scale": 1,
+  "size": {
+   "w": 678,
+   "h": 680
+  },
+  "format": "RGBA8888",
+  "note": "frame sizes in px; divide by scale for pt"
+ }
+}

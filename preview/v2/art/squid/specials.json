@@ -1,0 +1,401 @@
+{
+ "note": "All special tiles share the 48x60 CSS px tile canvas. Composite order: tile_base (or a skin base), face, then overlays. ids are stable.",
+ "tile_canvas_px_1x": [
+  48,
+  60
+ ],
+ "scales": [
+  "",
+  "@2x",
+  "@3x"
+ ],
+ "atlas": "atlas/atlas_special@Nx.json",
+ "faces": [
+  {
+   "id": "special_bomb",
+   "name": "Bomb",
+   "role": "clears the tiles around it when matched",
+   "face": "tiles/special/face_special_bomb.png",
+   "full": "tiles/special/tile_special_bomb.png",
+   "icon": "ui/special/icon_bomb.png",
+   "card": "ui/cards/card_bomb.png"
+  },
+  {
+   "id": "special_wild",
+   "name": "Wild (rainbow)",
+   "role": "matches any tile (rainbow art)",
+   "face": "tiles/special/face_special_wild.png",
+   "full": "tiles/special/tile_special_wild.png",
+   "icon": "ui/special/icon_wild.png",
+   "card": "ui/cards/card_wild.png"
+  },
+  {
+   "id": "special_wild_star",
+   "name": "Wild (star, alt art)",
+   "role": "alt art for the wild tile (star)",
+   "face": "tiles/special/face_special_wild_star.png",
+   "full": "tiles/special/tile_special_wild_star.png",
+   "icon": "ui/special/icon_wild.png",
+   "card": "ui/cards/card_wild.png"
+  },
+  {
+   "id": "special_key",
+   "name": "Key",
+   "role": "unlocks a locked tile",
+   "face": "tiles/special/face_special_key.png",
+   "full": "tiles/special/tile_special_key.png",
+   "icon": "ui/special/icon_key.png",
+   "card": "ui/cards/card_key.png"
+  },
+  {
+   "id": "special_slot_plus",
+   "name": "Extra Slot +1",
+   "role": "adds one tray slot",
+   "face": "tiles/special/face_special_slot_plus.png",
+   "full": "tiles/special/tile_special_slot_plus.png",
+   "icon": "ui/special/icon_slot_plus.png",
+   "card": "ui/cards/card_slot.png"
+  }
+ ],
+ "overlays": [
+  {
+   "id": "overlay_ice",
+   "name": "Frozen (intact)",
+   "state": "ice_full",
+   "use": "sits on top of any tile; face stays readable beneath",
+   "file": "tiles/special/overlay_ice.png",
+   "icon": "ui/special/icon_ice.png",
+   "card": "ui/cards/card_ice.png"
+  },
+  {
+   "id": "overlay_ice_cracked",
+   "name": "Frozen (cracked, 1 hit left)",
+   "state": "ice_cracked",
+   "use": "replace overlay_ice with this after the first hit",
+   "file": "tiles/special/overlay_ice_cracked.png",
+   "icon": "ui/special/icon_ice.png",
+   "card": "ui/cards/card_ice.png"
+  },
+  {
+   "id": "overlay_lock",
+   "name": "Locked",
+   "state": "locked",
+   "use": "padlock corner badge plus a faint grey tint; face stays readable",
+   "file": "tiles/special/overlay_lock.png",
+   "icon": "ui/special/icon_lock.png",
+   "card": "ui/cards/card_lock.png"
+  },
+  {
+   "id": "overlay_lock_open",
+   "name": "Unlocked (end state)",
+   "state": "unlocked",
+   "use": "open padlock, no tint; show briefly before removing the lock",
+   "file": "tiles/special/overlay_lock_open.png",
+   "icon": "ui/special/icon_lock.png",
+   "card": "ui/cards/card_lock.png"
+  }
+ ],
+ "back_variants": [
+  {
+   "id": "tile_back",
+   "name": "Face-down (existing)",
+   "file": "tiles/base/tile_back.png"
+  },
+  {
+   "id": "tile_back_hidden",
+   "name": "Hidden until uncovered (? mark)",
+   "file": "tiles/special/tile_back_hidden.png",
+   "card": "ui/cards/card_hidden.png"
+  }
+ ],
+ "fx_frames": [
+  {
+   "id": "fx_bomb_burst",
+   "canvas_px_1x": [
+    96,
+    96
+   ],
+   "anchor": "centre on the bomb tile centre (24,30) in tile px; so draw at tile x-24, y-18",
+   "phase": "peak"
+  },
+  {
+   "id": "fx_bomb_dust",
+   "canvas_px_1x": [
+    96,
+    96
+   ],
+   "anchor": "same as fx_bomb_burst",
+   "phase": "end"
+  },
+  {
+   "id": "fx_ice_shatter",
+   "canvas_px_1x": [
+    96,
+    96
+   ],
+   "anchor": "same as fx_bomb_burst",
+   "phase": "end (after overlay_ice_cracked)"
+  }
+ ],
+ "icons": [
+  {
+   "id": "icon_bomb",
+   "file": "ui/special/icon_bomb.png",
+   "size_px_1x": [
+    32,
+    32
+   ]
+  },
+  {
+   "id": "icon_wild",
+   "file": "ui/special/icon_wild.png",
+   "size_px_1x": [
+    32,
+    32
+   ]
+  },
+  {
+   "id": "icon_key",
+   "file": "ui/special/icon_key.png",
+   "size_px_1x": [
+    32,
+    32
+   ]
+  },
+  {
+   "id": "icon_lock",
+   "file": "ui/special/icon_lock.png",
+   "size_px_1x": [
+    32,
+    32
+   ]
+  },
+  {
+   "id": "icon_ice",
+   "file": "ui/special/icon_ice.png",
+   "size_px_1x": [
+    32,
+    32
+   ]
+  },
+  {
+   "id": "icon_slot_plus",
+   "file": "ui/special/icon_slot_plus.png",
+   "size_px_1x": [
+    32,
+    32
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "card_bomb",
+   "composited": "ui/cards/card_bomb.png",
+   "bigtile_part": "ui/cards/card_bigtile_bomb.png",
+   "size_px_1x": [
+    300,
+    380
+   ],
+   "suggested_title": "Bomb",
+   "suggested_copy": "Match it to blow up the tiles around it."
+  },
+  {
+   "id": "card_wild",
+   "composited": "ui/cards/card_wild.png",
+   "bigtile_part": "ui/cards/card_bigtile_wild.png",
+   "size_px_1x": [
+    300,
+    380
+   ],
+   "suggested_title": "Wild Tile",
+   "suggested_copy": "It counts as any tile in a set of three."
+  },
+  {
+   "id": "card_ice",
+   "composited": "ui/cards/card_ice.png",
+   "bigtile_part": "ui/cards/card_bigtile_ice.png",
+   "size_px_1x": [
+    300,
+    380
+   ],
+   "suggested_title": "Frozen Tile",
+   "suggested_copy": "Clear a set next to it twice to break the ice."
+  },
+  {
+   "id": "card_lock",
+   "composited": "ui/cards/card_lock.png",
+   "bigtile_part": "ui/cards/card_bigtile_lock.png",
+   "size_px_1x": [
+    300,
+    380
+   ],
+   "suggested_title": "Locked Tile",
+   "suggested_copy": "Pick up the key tile to unlock it."
+  },
+  {
+   "id": "card_key",
+   "composited": "ui/cards/card_key.png",
+   "bigtile_part": "ui/cards/card_bigtile_key.png",
+   "size_px_1x": [
+    300,
+    380
+   ],
+   "suggested_title": "Key Tile",
+   "suggested_copy": "Match the key to open a locked tile."
+  },
+  {
+   "id": "card_slot",
+   "composited": "ui/cards/card_slot.png",
+   "bigtile_part": "ui/cards/card_bigtile_slot.png",
+   "size_px_1x": [
+    300,
+    380
+   ],
+   "suggested_title": "Extra Slot",
+   "suggested_copy": "Match it to add one more tray slot."
+  },
+  {
+   "id": "card_hidden",
+   "composited": "ui/cards/card_hidden.png",
+   "bigtile_part": "ui/cards/card_bigtile_hidden.png",
+   "size_px_1x": [
+    300,
+    380
+   ],
+   "suggested_title": "Hidden Tile",
+   "suggested_copy": "It flips face up once nothing covers it."
+  }
+ ],
+ "card_parts": {
+  "frame_9slice": "ui/cards/card_9slice.png",
+  "art_plate": "ui/cards/card_art_plate.png",
+  "button_got_it": "ui/cards/btn_gotit.png",
+  "blank_button": "ui/panels/btn_green_blank.png"
+ },
+ "skins": [
+  {
+   "id": "classic",
+   "folder": "tiles/base",
+   "name": "Classic cream"
+  },
+  {
+   "id": "jade",
+   "name": "Jade",
+   "folder": "tiles/skins/jade",
+   "pieces": [
+    "jade_tile_base",
+    "jade_tile_back",
+    "jade_tile_edge",
+    "jade_overlay_select",
+    "jade_overlay_hint",
+    "jade_overlay_blocked"
+   ],
+   "thumb": "ui/shop/thumb_skin_jade.png",
+   "swatch": "ui/shop/swatch_jade.png"
+  },
+  {
+   "id": "ivorynavy",
+   "name": "Ivory & Navy",
+   "folder": "tiles/skins/ivorynavy",
+   "pieces": [
+    "ivorynavy_tile_base",
+    "ivorynavy_tile_back",
+    "ivorynavy_tile_edge",
+    "ivorynavy_overlay_select",
+    "ivorynavy_overlay_hint",
+    "ivorynavy_overlay_blocked"
+   ],
+   "thumb": "ui/shop/thumb_skin_ivorynavy.png",
+   "swatch": "ui/shop/swatch_ivorynavy.png"
+  }
+ ],
+ "backgrounds": [
+  {
+   "id": "teal",
+   "name": "Teal (default)",
+   "tile": "ui/background/bg_pattern_tile.png",
+   "full": "ui/background/bg_full_portrait.png",
+   "thumb": "ui/shop/thumb_bg_teal.png",
+   "swatch": "ui/shop/swatch_bg_teal.png"
+  },
+  {
+   "id": "coral",
+   "name": "Sunset Coral",
+   "tile": "ui/background/themes/bg_coral_tile.png",
+   "full": "ui/background/themes/bg_coral_full_portrait.png",
+   "thumb": "ui/shop/thumb_bg_coral.png",
+   "swatch": "ui/shop/swatch_bg_coral.png"
+  },
+  {
+   "id": "indigo",
+   "name": "Night Indigo",
+   "tile": "ui/background/themes/bg_indigo_tile.png",
+   "full": "ui/background/themes/bg_indigo_full_portrait.png",
+   "thumb": "ui/shop/thumb_bg_indigo.png",
+   "swatch": "ui/shop/swatch_bg_indigo.png"
+  }
+ ],
+ "map": {
+  "tile": "ui/map/map_path_tile.png",
+  "nodes": [
+   "node_locked",
+   "node_current",
+   "node_completed_blank",
+   "node_completed_s0",
+   "node_completed_s1",
+   "node_completed_s2",
+   "node_completed_s3"
+  ],
+  "parts": [
+   "marker_here",
+   "star_full",
+   "star_empty"
+  ],
+  "props": [
+   "prop_bush",
+   "prop_tree",
+   "prop_flowers_pink",
+   "prop_flowers_yellow",
+   "prop_rock",
+   "prop_pond"
+  ]
+ },
+ "daily": {
+  "ids": [
+   "daily_bg_full_portrait",
+   "daily_bg_tile",
+   "daily_header",
+   "daily_day_badge",
+   "daily_day_badge_today",
+   "daily_day_badge_done",
+   "daily_day_badge_large",
+   "daily_icon",
+   "daily_icon_dot",
+   "daily_icon_done",
+   "check_done",
+   "check_done_small"
+  ]
+ },
+ "combo": {
+  "ids": [
+   "combo_plate_x2",
+   "combo_badge_x2",
+   "combo_plate_x3",
+   "combo_badge_x3",
+   "combo_plate_x4",
+   "combo_badge_x4",
+   "combo_plate_x5",
+   "combo_badge_x5",
+   "combo_popup_x2_example"
+  ]
+ },
+ "coins": {
+  "ids": [
+   "coin_large",
+   "coin_small",
+   "coin_pill",
+   "btn_plus",
+   "coin_counter_example"
+  ]
+ }
+}
