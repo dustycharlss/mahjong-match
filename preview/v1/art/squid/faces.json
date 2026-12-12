@@ -1,0 +1,293 @@
+{
+ "faces": [
+  {
+   "index": 0,
+   "id": "dot_1",
+   "name": "One Dot",
+   "group": "dots",
+   "face": "tiles/faces/face_dot_1.png",
+   "full": "tiles/full/tile_dot_1.png"
+  },
+  {
+   "index": 1,
+   "id": "dot_2",
+   "name": "Two Dots",
+   "group": "dots",
+   "face": "tiles/faces/face_dot_2.png",
+   "full": "tiles/full/tile_dot_2.png"
+  },
+  {
+   "index": 2,
+   "id": "dot_3",
+   "name": "Three Dots",
+   "group": "dots",
+   "face": "tiles/faces/face_dot_3.png",
+   "full": "tiles/full/tile_dot_3.png"
+  },
+  {
+   "index": 3,
+   "id": "dot_4",
+   "name": "Four Dots",
+   "group": "dots",
+   "face": "tiles/faces/face_dot_4.png",
+   "full": "tiles/full/tile_dot_4.png"
+  },
+  {
+   "index": 4,
+   "id": "dot_5",
+   "name": "Five Dots",
+   "group": "dots",
+   "face": "tiles/faces/face_dot_5.png",
+   "full": "tiles/full/tile_dot_5.png"
+  },
+  {
+   "index": 5,
+   "id": "bam_1",
+   "name": "One Bamboo",
+   "group": "bamboo",
+   "face": "tiles/faces/face_bam_1.png",
+   "full": "tiles/full/tile_bam_1.png"
+  },
+  {
+   "index": 6,
+   "id": "bam_2",
+   "name": "Two Bamboo",
+   "group": "bamboo",
+   "face": "tiles/faces/face_bam_2.png",
+   "full": "tiles/full/tile_bam_2.png"
+  },
+  {
+   "index": 7,
+   "id": "bam_3",
+   "name": "Three Bamboo",
+   "group": "bamboo",
+   "face": "tiles/faces/face_bam_3.png",
+   "full": "tiles/full/tile_bam_3.png"
+  },
+  {
+   "index": 8,
+   "id": "bam_4",
+   "name": "Four Bamboo",
+   "group": "bamboo",
+   "face": "tiles/faces/face_bam_4.png",
+   "full": "tiles/full/tile_bam_4.png"
+  },
+  {
+   "index": 9,
+   "id": "char_1",
+   "name": "Character 1",
+   "group": "characters",
+   "face": "tiles/faces/face_char_1.png",
+   "full": "tiles/full/tile_char_1.png"
+  },
+  {
+   "index": 10,
+   "id": "char_2",
+   "name": "Character 2",
+   "group": "characters",
+   "face": "tiles/faces/face_char_2.png",
+   "full": "tiles/full/tile_char_2.png"
+  },
+  {
+   "index": 11,
+   "id": "char_3",
+   "name": "Character 3",
+   "group": "characters",
+   "face": "tiles/faces/face_char_3.png",
+   "full": "tiles/full/tile_char_3.png"
+  },
+  {
+   "index": 12,
+   "id": "char_9",
+   "name": "Character 9",
+   "group": "characters",
+   "face": "tiles/faces/face_char_9.png",
+   "full": "tiles/full/tile_char_9.png"
+  },
+  {
+   "index": 13,
+   "id": "wind_east",
+   "name": "East Wind",
+   "group": "winds",
+   "face": "tiles/faces/face_wind_east.png",
+   "full": "tiles/full/tile_wind_east.png"
+  },
+  {
+   "index": 14,
+   "id": "wind_south",
+   "name": "South Wind",
+   "group": "winds",
+   "face": "tiles/faces/face_wind_south.png",
+   "full": "tiles/full/tile_wind_south.png"
+  },
+  {
+   "index": 15,
+   "id": "wind_west",
+   "name": "West Wind",
+   "group": "winds",
+   "face": "tiles/faces/face_wind_west.png",
+   "full": "tiles/full/tile_wind_west.png"
+  },
+  {
+   "index": 16,
+   "id": "wind_north",
+   "name": "North Wind",
+   "group": "winds",
+   "face": "tiles/faces/face_wind_north.png",
+   "full": "tiles/full/tile_wind_north.png"
+  },
+  {
+   "index": 17,
+   "id": "dragon_red",
+   "name": "Red Dragon",
+   "group": "dragons",
+   "face": "tiles/faces/face_dragon_red.png",
+   "full": "tiles/full/tile_dragon_red.png"
+  },
+  {
+   "index": 18,
+   "id": "dragon_green",
+   "name": "Green Dragon",
+   "group": "dragons",
+   "face": "tiles/faces/face_dragon_green.png",
+   "full": "tiles/full/tile_dragon_green.png"
+  },
+  {
+   "index": 19,
+   "id": "dragon_white",
+   "name": "White Dragon",
+   "group": "dragons",
+   "face": "tiles/faces/face_dragon_white.png",
+   "full": "tiles/full/tile_dragon_white.png"
+  },
+  {
+   "index": 20,
+   "id": "flower_lotus",
+   "name": "Lotus",
+   "group": "flowers",
+   "face": "tiles/faces/face_flower_lotus.png",
+   "full": "tiles/full/tile_flower_lotus.png"
+  },
+  {
+   "index": 21,
+   "id": "flower_plum",
+   "name": "Plum Blossom",
+   "group": "flowers",
+   "face": "tiles/faces/face_flower_plum.png",
+   "full": "tiles/full/tile_flower_plum.png"
+  },
+  {
+   "index": 22,
+   "id": "flower_chrys",
+   "name": "Chrysanthemum",
+   "group": "flowers",
+   "face": "tiles/faces/face_flower_chrys.png",
+   "full": "tiles/full/tile_flower_chrys.png"
+  },
+  {
+   "index": 23,
+   "id": "flower_orchid",
+   "name": "Orchid",
+   "group": "flowers",
+   "face": "tiles/faces/face_flower_orchid.png",
+   "full": "tiles/full/tile_flower_orchid.png"
+  },
+  {
+   "index": 24,
+   "id": "season_spring",
+   "name": "Spring Sprout",
+   "group": "seasons",
+   "face": "tiles/faces/face_season_spring.png",
+   "full": "tiles/full/tile_season_spring.png"
+  },
+  {
+   "index": 25,
+   "id": "season_summer",
+   "name": "Summer Sun",
+   "group": "seasons",
+   "face": "tiles/faces/face_season_summer.png",
+   "full": "tiles/full/tile_season_summer.png"
+  },
+  {
+   "index": 26,
+   "id": "season_autumn",
+   "name": "Autumn Leaf",
+   "group": "seasons",
+   "face": "tiles/faces/face_season_autumn.png",
+   "full": "tiles/full/tile_season_autumn.png"
+  },
+  {
+   "index": 27,
+   "id": "season_winter",
+   "name": "Winter Snowflake",
+   "group": "seasons",
+   "face": "tiles/faces/face_season_winter.png",
+   "full": "tiles/full/tile_season_winter.png"
+  },
+  {
+   "index": 28,
+   "id": "fruit_watermelon",
+   "name": "Watermelon",
+   "group": "fruit",
+   "face": "tiles/faces/face_fruit_watermelon.png",
+   "full": "tiles/full/tile_fruit_watermelon.png"
+  },
+  {
+   "index": 29,
+   "id": "fruit_cherries",
+   "name": "Cherries",
+   "group": "fruit",
+   "face": "tiles/faces/face_fruit_cherries.png",
+   "full": "tiles/full/tile_fruit_cherries.png"
+  },
+  {
+   "index": 30,
+   "id": "fruit_strawberry",
+   "name": "Strawberry",
+   "group": "fruit",
+   "face": "tiles/faces/face_fruit_strawberry.png",
+   "full": "tiles/full/tile_fruit_strawberry.png"
+  },
+  {
+   "index": 31,
+   "id": "fruit_grapes",
+   "name": "Grapes",
+   "group": "fruit",
+   "face": "tiles/faces/face_fruit_grapes.png",
+   "full": "tiles/full/tile_fruit_grapes.png"
+  },
+  {
+   "index": 32,
+   "id": "animal_bunny",
+   "name": "Bunny",
+   "group": "animals",
+   "face": "tiles/faces/face_animal_bunny.png",
+   "full": "tiles/full/tile_animal_bunny.png"
+  },
+  {
+   "index": 33,
+   "id": "animal_cat",
+   "name": "Cat",
+   "group": "animals",
+   "face": "tiles/faces/face_animal_cat.png",
+   "full": "tiles/full/tile_animal_cat.png"
+  },
+  {
+   "index": 34,
+   "id": "animal_fish",
+   "name": "Fish",
+   "group": "animals",
+   "face": "tiles/faces/face_animal_fish.png",
+   "full": "tiles/full/tile_animal_fish.png"
+  },
+  {
+   "index": 35,
+   "id": "animal_panda",
+   "name": "Panda",
+   "group": "animals",
+   "face": "tiles/faces/face_animal_panda.png",
+   "full": "tiles/full/tile_animal_panda.png"
+  }
+ ],
+ "match_rule": "tiles match only when id is identical (one id per face, no mixed-face sets)"
+}

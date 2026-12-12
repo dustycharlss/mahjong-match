@@ -1,0 +1,281 @@
+{
+ "note": "Insets are [left, top, right, bottom]. px_by_scale are source-image pixels for that scale (use as border-image-slice). css_border_width_px are the drawn border widths in CSS px (same at every DPR). fill = keep the middle.",
+ "slices": {
+  "panel_win_9slice": {
+   "file_1x": "ui/panels/panel_win_9slice.png",
+   "files": {
+    "@1x": "ui/panels/panel_win_9slice.png",
+    "@2x": "ui/panels/panel_win_9slice@2x.png",
+    "@3x": "ui/panels/panel_win_9slice@3x.png"
+   },
+   "inset_css_px": [
+    44,
+    76,
+    44,
+    36
+   ],
+   "px_by_scale": {
+    "@1x": [
+     44,
+     76,
+     44,
+     36
+    ],
+    "@2x": [
+     88,
+     152,
+     88,
+     72
+    ],
+    "@3x": [
+     132,
+     228,
+     132,
+     108
+    ]
+   },
+   "css_border_image": {
+    "@1x": "border-image: url(\"ui/panels/panel_win_9slice.png\") 76 44 36 44 fill / 76px 44px 36px 44px stretch;",
+    "@2x": "border-image: url(\"ui/panels/panel_win_9slice@2x.png\") 152 88 72 88 fill / 76px 44px 36px 44px stretch;",
+    "@3x": "border-image: url(\"ui/panels/panel_win_9slice@3x.png\") 228 132 108 132 fill / 76px 44px 36px 44px stretch;"
+   },
+   "overlay": "ui/panels/panel_overlay_stars"
+  },
+  "panel_lose_9slice": {
+   "file_1x": "ui/panels/panel_lose_9slice.png",
+   "files": {
+    "@1x": "ui/panels/panel_lose_9slice.png",
+    "@2x": "ui/panels/panel_lose_9slice@2x.png",
+    "@3x": "ui/panels/panel_lose_9slice@3x.png"
+   },
+   "inset_css_px": [
+    44,
+    76,
+    44,
+    36
+   ],
+   "px_by_scale": {
+    "@1x": [
+     44,
+     76,
+     44,
+     36
+    ],
+    "@2x": [
+     88,
+     152,
+     88,
+     72
+    ],
+    "@3x": [
+     132,
+     228,
+     132,
+     108
+    ]
+   },
+   "css_border_image": {
+    "@1x": "border-image: url(\"ui/panels/panel_lose_9slice.png\") 76 44 36 44 fill / 76px 44px 36px 44px stretch;",
+    "@2x": "border-image: url(\"ui/panels/panel_lose_9slice@2x.png\") 152 88 72 88 fill / 76px 44px 36px 44px stretch;",
+    "@3x": "border-image: url(\"ui/panels/panel_lose_9slice@3x.png\") 228 132 108 132 fill / 76px 44px 36px 44px stretch;"
+   },
+   "overlay": "ui/panels/panel_overlay_tray"
+  },
+  "tray_frame": {
+   "file_1x": "ui/tray/tray_frame.png",
+   "files": {
+    "@1x": "ui/tray/tray_frame.png",
+    "@2x": "ui/tray/tray_frame@2x.png",
+    "@3x": "ui/tray/tray_frame@3x.png"
+   },
+   "inset_css_px": [
+    26,
+    24,
+    26,
+    26
+   ],
+   "px_by_scale": {
+    "@1x": [
+     26,
+     24,
+     26,
+     26
+    ],
+    "@2x": [
+     52,
+     48,
+     52,
+     52
+    ],
+    "@3x": [
+     78,
+     72,
+     78,
+     78
+    ]
+   },
+   "css_border_image": {
+    "@1x": "border-image: url(\"ui/tray/tray_frame.png\") 24 26 26 26 fill / 24px 26px 26px 26px stretch;",
+    "@2x": "border-image: url(\"ui/tray/tray_frame@2x.png\") 48 52 52 52 fill / 24px 26px 26px 26px stretch;",
+    "@3x": "border-image: url(\"ui/tray/tray_frame@3x.png\") 72 78 78 78 fill / 24px 26px 26px 26px stretch;"
+   },
+   "overlay": "ui/tray/tray_slot (x7, placed by layout)"
+  },
+  "level_plate": {
+   "file_1x": "ui/header/level_plate.png",
+   "files": {
+    "@1x": "ui/header/level_plate.png",
+    "@2x": "ui/header/level_plate@2x.png",
+    "@3x": "ui/header/level_plate@3x.png"
+   },
+   "inset_css_px": [
+    24,
+    22,
+    24,
+    24
+   ],
+   "px_by_scale": {
+    "@1x": [
+     24,
+     22,
+     24,
+     24
+    ],
+    "@2x": [
+     48,
+     44,
+     48,
+     48
+    ],
+    "@3x": [
+     72,
+     66,
+     72,
+     72
+    ]
+   },
+   "css_border_image": {
+    "@1x": "border-image: url(\"ui/header/level_plate.png\") 22 24 24 24 fill / 22px 24px 24px 24px stretch;",
+    "@2x": "border-image: url(\"ui/header/level_plate@2x.png\") 44 48 48 48 fill / 22px 24px 24px 24px stretch;",
+    "@3x": "border-image: url(\"ui/header/level_plate@3x.png\") 66 72 72 72 fill / 22px 24px 24px 24px stretch;"
+   }
+  },
+  "btn_green_blank": {
+   "file_1x": "ui/panels/btn_green_blank.png",
+   "files": {
+    "@1x": "ui/panels/btn_green_blank.png",
+    "@2x": "ui/panels/btn_green_blank@2x.png",
+    "@3x": "ui/panels/btn_green_blank@3x.png"
+   },
+   "inset_css_px": [
+    22,
+    18,
+    22,
+    22
+   ],
+   "px_by_scale": {
+    "@1x": [
+     22,
+     18,
+     22,
+     22
+    ],
+    "@2x": [
+     44,
+     36,
+     44,
+     44
+    ],
+    "@3x": [
+     66,
+     54,
+     66,
+     66
+    ]
+   },
+   "css_border_image": {
+    "@1x": "border-image: url(\"ui/panels/btn_green_blank.png\") 18 22 22 22 fill / 18px 22px 22px 22px stretch;",
+    "@2x": "border-image: url(\"ui/panels/btn_green_blank@2x.png\") 36 44 44 44 fill / 18px 22px 22px 22px stretch;",
+    "@3x": "border-image: url(\"ui/panels/btn_green_blank@3x.png\") 54 66 66 66 fill / 18px 22px 22px 22px stretch;"
+   }
+  },
+  "btn_orange_blank": {
+   "file_1x": "ui/panels/btn_orange_blank.png",
+   "files": {
+    "@1x": "ui/panels/btn_orange_blank.png",
+    "@2x": "ui/panels/btn_orange_blank@2x.png",
+    "@3x": "ui/panels/btn_orange_blank@3x.png"
+   },
+   "inset_css_px": [
+    22,
+    18,
+    22,
+    22
+   ],
+   "px_by_scale": {
+    "@1x": [
+     22,
+     18,
+     22,
+     22
+    ],
+    "@2x": [
+     44,
+     36,
+     44,
+     44
+    ],
+    "@3x": [
+     66,
+     54,
+     66,
+     66
+    ]
+   },
+   "css_border_image": {
+    "@1x": "border-image: url(\"ui/panels/btn_orange_blank.png\") 18 22 22 22 fill / 18px 22px 22px 22px stretch;",
+    "@2x": "border-image: url(\"ui/panels/btn_orange_blank@2x.png\") 36 44 44 44 fill / 18px 22px 22px 22px stretch;",
+    "@3x": "border-image: url(\"ui/panels/btn_orange_blank@3x.png\") 54 66 66 66 fill / 18px 22px 22px 22px stretch;"
+   }
+  },
+  "btn_blue_blank": {
+   "file_1x": "ui/panels/btn_blue_blank.png",
+   "files": {
+    "@1x": "ui/panels/btn_blue_blank.png",
+    "@2x": "ui/panels/btn_blue_blank@2x.png",
+    "@3x": "ui/panels/btn_blue_blank@3x.png"
+   },
+   "inset_css_px": [
+    22,
+    18,
+    22,
+    22
+   ],
+   "px_by_scale": {
+    "@1x": [
+     22,
+     18,
+     22,
+     22
+    ],
+    "@2x": [
+     44,
+     36,
+     44,
+     44
+    ],
+    "@3x": [
+     66,
+     54,
+     66,
+     66
+    ]
+   },
+   "css_border_image": {
+    "@1x": "border-image: url(\"ui/panels/btn_blue_blank.png\") 18 22 22 22 fill / 18px 22px 22px 22px stretch;",
+    "@2x": "border-image: url(\"ui/panels/btn_blue_blank@2x.png\") 36 44 44 44 fill / 18px 22px 22px 22px stretch;",
+    "@3x": "border-image: url(\"ui/panels/btn_blue_blank@3x.png\") 54 66 66 66 fill / 18px 22px 22px 22px stretch;"
+   }
+  }
+ }
+}
