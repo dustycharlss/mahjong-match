@@ -1,0 +1,192 @@
+{
+ "screen_css_px": [
+  360,
+  640
+ ],
+ "scales": {
+  "@1x": 1,
+  "@2x": 2,
+  "@3x": 3
+ },
+ "map": {
+  "tile_px_1x": [
+   360,
+   640
+  ],
+  "repeat": "vertical, seamless",
+  "path_centre_x": "x(y) = 180 + 70 * sin(2*pi*y / 640), y measured in the tile (and screen) CSS px; repeats every 640",
+  "node_canvas_px_1x": [
+   72,
+   80
+  ],
+  "node_circle_centre_in_canvas": [
+   36,
+   50
+  ],
+  "node_circle_radius": 24,
+  "node_spacing_y": 80,
+  "place_node": "draw the node canvas at (x(y) - 36, y - 50) for the node centre y",
+  "marker_canvas_px_1x": [
+   36,
+   48
+  ],
+  "marker_tip_in_canvas": [
+   18,
+   46
+  ],
+  "place_marker": "with (nodeX, nodeY) = node circle centre: draw the marker canvas at (nodeX - 18, nodeY - 79), so the tip sits 8px above the circle",
+  "number_text": {
+   "font": "Fredoka 700",
+   "size_px": 22,
+   "colour_current": "#2B2233",
+   "colour_completed": "#F6F0E0",
+   "centre": "node centre"
+  },
+  "stars_in_canvas": [
+   [
+    14,
+    24,
+    9
+   ],
+   [
+    36,
+    14,
+    11
+   ],
+   [
+    58,
+    24,
+    9
+   ]
+  ],
+  "props_note": "place props at least 54px from the path centre line"
+ },
+ "card": {
+  "size_px_1x": [
+   300,
+   380
+  ],
+  "title_centre": [
+   150,
+   40
+  ],
+  "art_plate": [
+   62,
+   80,
+   176,
+   136
+  ],
+  "big_tile": [
+   102,
+   88,
+   96,
+   120
+  ],
+  "copy_rect": [
+   28,
+   224,
+   244,
+   56
+  ],
+  "copy_font": "Fredoka 500, 19px, #2B2233, centred, line height 25",
+  "title_font": "Fredoka 600 24px #F6F0E0 with 2px #3A2A1E shadow",
+  "button": [
+   88,
+   304,
+   124,
+   56
+  ],
+  "button_label": "Got it"
+ },
+ "coins": {
+  "pill_px_1x": [
+   116,
+   40
+  ],
+  "coin_small_px": [
+   24,
+   24
+  ],
+  "coin_small_at": [
+   -4,
+   5
+  ],
+  "plus_btn_px": [
+   34,
+   36
+  ],
+  "plus_btn_at": [
+   84,
+   0
+  ],
+  "text_centre": [
+   48,
+   19
+  ],
+  "text_font": "Fredoka 600 18px #F2C14E",
+  "example_canvas_px": [
+   124,
+   40
+  ]
+ },
+ "combo": {
+  "plate_px_1x": [
+   180,
+   56
+  ],
+  "badge_px_1x": [
+   52,
+   52
+  ],
+  "badge_at_in_popup": [
+   0,
+   4
+  ],
+  "plate_at_in_popup": [
+   24,
+   2
+  ],
+  "popup_canvas_px": [
+   204,
+   60
+  ],
+  "badge_text": "x2..x5, Fredoka 700 24px #F6F0E0 with 2.4px #2B2233 outline, centre (26,30)",
+  "label_text": "Combo!, Fredoka 700 26px, same style, centre (128,28)"
+ },
+ "daily": {
+  "header_px_1x": [
+   340,
+   72
+  ],
+  "header_text_centre": [
+   170,
+   32
+  ],
+  "day_badge_px_1x": [
+   56,
+   64
+  ],
+  "day_number_centre": [
+   28,
+   42
+  ],
+  "daily_icon_px_1x": [
+   64,
+   66
+  ]
+ },
+ "thumbs": {
+  "skin_thumb_px": [
+   56,
+   64
+  ],
+  "bg_thumb_px": [
+   56,
+   80
+  ],
+  "swatch_px": [
+   24,
+   24
+  ]
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "frames": {
+  "node_locked": {
+   "frame": {
+    "x": 558,
+    "y": 0,
+    "w": 72,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/node_locked.png"
+  },
+  "node_current": {
+   "frame": {
+    "x": 484,
+    "y": 0,
+    "w": 72,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/node_current.png"
+  },
+  "node_completed_blank": {
+   "frame": {
+    "x": 114,
+    "y": 0,
+    "w": 72,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/node_completed_blank.png"
+  },
+  "node_completed_s0": {
+   "frame": {
+    "x": 188,
+    "y": 0,
+    "w": 72,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/node_completed_s0.png"
+  },
+  "node_completed_s1": {
+   "frame": {
+    "x": 262,
+    "y": 0,
+    "w": 72,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/node_completed_s1.png"
+  },
+  "node_completed_s2": {
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 72,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/node_completed_s2.png"
+  },
+  "node_completed_s3": {
+   "frame": {
+    "x": 410,
+    "y": 0,
+    "w": 72,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/node_completed_s3.png"
+  },
+  "marker_here": {
+   "frame": {
+    "x": 158,
+    "y": 400,
+    "w": 36,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/marker_here.png"
+  },
+  "star_full": {
+   "frame": {
+    "x": 348,
+    "y": 454,
+    "w": 20,
+    "h": 20
+   },
+   "sourceSize": {
+    "w": 20,
+    "h": 20
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/star_full.png"
+  },
+  "star_empty": {
+   "frame": {
+    "x": 326,
+    "y": 454,
+    "w": 20,
+    "h": 20
+   },
+   "sourceSize": {
+    "w": 20,
+    "h": 20
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/star_empty.png"
+  },
+  "prop_bush": {
+   "frame": {
+    "x": 518,
+    "y": 400,
+    "w": 56,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/props/prop_bush.png"
+  },
+  "prop_tree": {
+   "frame": {
+    "x": 174,
+    "y": 130,
+    "w": 56,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/props/prop_tree.png"
+  },
+  "prop_flowers_pink": {
+   "frame": {
+    "x": 612,
+    "y": 400,
+    "w": 40,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 40,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/props/prop_flowers_pink.png"
+  },
+  "prop_flowers_yellow": {
+   "frame": {
+    "x": 0,
+    "y": 454,
+    "w": 40,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 40,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/props/prop_flowers_yellow.png"
+  },
+  "prop_rock": {
+   "frame": {
+    "x": 76,
+    "y": 454,
+    "w": 44,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 44,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/props/prop_rock.png"
+  },
+  "prop_pond": {
+   "frame": {
+    "x": 196,
+    "y": 400,
+    "w": 76,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/map/props/prop_pond.png"
+  },
+  "daily_header": {
+   "frame": {
+    "x": 232,
+    "y": 130,
+    "w": 340,
+    "h": 72
+   },
+   "sourceSize": {
+    "w": 340,
+    "h": 72
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/daily_header.png"
+  },
+  "daily_day_badge": {
+   "frame": {
+    "x": 132,
+    "y": 212,
+    "w": 56,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/daily_day_badge.png"
+  },
+  "daily_day_badge_today": {
+   "frame": {
+    "x": 248,
+    "y": 212,
+    "w": 56,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/daily_day_badge_today.png"
+  },
+  "daily_day_badge_done": {
+   "frame": {
+    "x": 190,
+    "y": 212,
+    "w": 56,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/daily_day_badge_done.png"
+  },
+  "daily_day_badge_large": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/daily_day_badge_large.png"
+  },
+  "daily_icon": {
+   "frame": {
+    "x": 574,
+    "y": 130,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/daily_icon.png"
+  },
+  "daily_icon_dot": {
+   "frame": {
+    "x": 66,
+    "y": 212,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/daily_icon_dot.png"
+  },
+  "daily_icon_done": {
+   "frame": {
+    "x": 0,
+    "y": 212,
+    "w": 64,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/daily_icon_done.png"
+  },
+  "check_done": {
+   "frame": {
+    "x": 42,
+    "y": 454,
+    "w": 32,
+    "h": 34
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 34
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/check_done.png"
+  },
+  "check_done_small": {
+   "frame": {
+    "x": 304,
+    "y": 454,
+    "w": 20,
+    "h": 21
+   },
+   "sourceSize": {
+    "w": 20,
+    "h": 21
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/daily/check_done_small.png"
+  },
+  "combo_plate_x2": {
+   "frame": {
+    "x": 332,
+    "y": 280,
+    "w": 180,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_plate_x2.png"
+  },
+  "combo_badge_x2": {
+   "frame": {
+    "x": 546,
+    "y": 342,
+    "w": 52,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 52,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_badge_x2.png"
+  },
+  "combo_plate_x3": {
+   "frame": {
+    "x": 0,
+    "y": 342,
+    "w": 180,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_plate_x3.png"
+  },
+  "combo_badge_x3": {
+   "frame": {
+    "x": 600,
+    "y": 342,
+    "w": 52,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 52,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_badge_x3.png"
+  },
+  "combo_plate_x4": {
+   "frame": {
+    "x": 182,
+    "y": 342,
+    "w": 180,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_plate_x4.png"
+  },
+  "combo_badge_x4": {
+   "frame": {
+    "x": 0,
+    "y": 400,
+    "w": 52,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 52,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_badge_x4.png"
+  },
+  "combo_plate_x5": {
+   "frame": {
+    "x": 364,
+    "y": 342,
+    "w": 180,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_plate_x5.png"
+  },
+  "combo_badge_x5": {
+   "frame": {
+    "x": 54,
+    "y": 400,
+    "w": 52,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 52,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_badge_x5.png"
+  },
+  "combo_popup_x2_example": {
+   "frame": {
+    "x": 0,
+    "y": 280,
+    "w": 204,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/combo/combo_popup_x2_example.png"
+  },
+  "coin_large": {
+   "frame": {
+    "x": 108,
+    "y": 400,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/coins/coin_large.png"
+  },
+  "coin_small": {
+   "frame": {
+    "x": 122,
+    "y": 454,
+    "w": 24,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/coins/coin_small.png"
+  },
+  "coin_pill": {
+   "frame": {
+    "x": 400,
+    "y": 400,
+    "w": 116,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/coins/coin_pill.png"
+  },
+  "btn_plus": {
+   "frame": {
+    "x": 576,
+    "y": 400,
+    "w": 34,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/coins/btn_plus.png"
+  },
+  "coin_counter_example": {
+   "frame": {
+    "x": 274,
+    "y": 400,
+    "w": 124,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/coins/coin_counter_example.png"
+  },
+  "thumb_skin_classic": {
+   "frame": {
+    "x": 422,
+    "y": 212,
+    "w": 56,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/thumb_skin_classic.png"
+  },
+  "thumb_skin_jade": {
+   "frame": {
+    "x": 538,
+    "y": 212,
+    "w": 56,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/thumb_skin_jade.png"
+  },
+  "thumb_skin_ivorynavy": {
+   "frame": {
+    "x": 480,
+    "y": 212,
+    "w": 56,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/thumb_skin_ivorynavy.png"
+  },
+  "thumb_bg_teal": {
+   "frame": {
+    "x": 116,
+    "y": 130,
+    "w": 56,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/thumb_bg_teal.png"
+  },
+  "thumb_bg_coral": {
+   "frame": {
+    "x": 0,
+    "y": 130,
+    "w": 56,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/thumb_bg_coral.png"
+  },
+  "thumb_bg_indigo": {
+   "frame": {
+    "x": 58,
+    "y": 130,
+    "w": 56,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/thumb_bg_indigo.png"
+  },
+  "thumb_ring_selected": {
+   "frame": {
+    "x": 364,
+    "y": 212,
+    "w": 56,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/thumb_ring_selected.png"
+  },
+  "thumb_locked_overlay": {
+   "frame": {
+    "x": 306,
+    "y": 212,
+    "w": 56,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/thumb_locked_overlay.png"
+  },
+  "swatch_classic": {
+   "frame": {
+    "x": 226,
+    "y": 454,
+    "w": 24,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/swatch_classic.png"
+  },
+  "swatch_jade": {
+   "frame": {
+    "x": 278,
+    "y": 454,
+    "w": 24,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/swatch_jade.png"
+  },
+  "swatch_ivorynavy": {
+   "frame": {
+    "x": 252,
+    "y": 454,
+    "w": 24,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/swatch_ivorynavy.png"
+  },
+  "swatch_bg_teal": {
+   "frame": {
+    "x": 200,
+    "y": 454,
+    "w": 24,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/swatch_bg_teal.png"
+  },
+  "swatch_bg_coral": {
+   "frame": {
+    "x": 148,
+    "y": 454,
+    "w": 24,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/swatch_bg_coral.png"
+  },
+  "swatch_bg_indigo": {
+   "frame": {
+    "x": 174,
+    "y": 454,
+    "w": 24,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/shop/swatch_bg_indigo.png"
+  },
+  "btn_gotit": {
+   "frame": {
+    "x": 206,
+    "y": 280,
+    "w": 124,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 124,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "ui/cards/btn_gotit.png"
+  }
+ },
+ "meta": {
+  "image": "atlas_expansion@1x.png",
+  "scale": 1,
+  "size": {
+   "w": 652,
+   "h": 490
+  },
+  "format": "RGBA8888",
+  "note": "frame sizes in px; divide by scale for CSS px"
+ }
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#1F6F73">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mahjong Match">
+<title>Mahjong Match</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="art/squid/icons/icon-192.png">
+<link rel="apple-touch-icon" href="art/squid/icons/apple-touch-icon-180.png">
+<link rel="apple-touch-startup-image" href="art/squid/icons/splash-1080x1920.png">
+<link rel="apple-touch-startup-image" media="(device-width: 360px) and (device-height: 640px) and (-webkit-device-pixel-ratio: 3)" href="art/squid/icons/splash-1080x1920.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- LEVEL MAP (home) -->
+<section id="scrMap" class="screen show">
+  <header class="mapTop">
+    <div class="coins" id="coinPill"><span class="coin"></span><b id="coinNum">0</b><button id="bShopTop" class="plus" aria-label="Shop">+</button></div>
+    <div class="starsTotal" id="starsTotal">★ 0</div>
+    <button id="bSettings" class="hbtn" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8 3.5-2.1-.7-.5-1.3 1-2-1.4-1.4-2 1-1.3-.5L13 4h-2l-.7 2.1-1.3.5-2-1L5.6 7l1 2-.5 1.3L4 11v2l2.1.7.5 1.3-1 2L7 18.4l2-1 1.3.5L11 20h2l.7-2.1 1.3-.5 2 1 1.4-1.4-1-2 .5-1.3L20 13Z" fill="currentColor"/></svg></button>
+  </header>
+  <div class="mapBtns">
+    <button id="bDaily" class="pill daily"><span class="dIco"></span><span id="dailyLbl">Daily puzzle</span></button>
+    <button id="bShop" class="pill">Shop</button>
+  </div>
+  <div id="mapScroll"><div id="mapPath"></div></div>
+</section>
+
+<!-- DAILY -->
+<section id="scrDaily" class="screen">
+  <header class="mapTop"><button id="bDailyBack" class="hbtn" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><h2 class="ribbon" id="dailyTitle">Daily puzzle</h2><span style="width:52px"></span></header>
+  <div class="dailyBody">
+    <div class="bigDay" id="bigDay"><div class="mon" id="bigMon">DEC</div><div class="num" id="bigNum">12</div></div>
+    <p class="dailyText" id="dailyText">A new puzzle every day. Same puzzle for everyone today.</p>
+    <div class="week" id="week"></div>
+    <button id="bDailyPlay" class="big primary">Play today's puzzle</button>
+    <p class="dailyText small">Reward: 30 coins the first time you finish it.</p>
+  </div>
+</section>
+
+<!-- GAME -->
+<section id="scrGame" class="screen">
+  <header id="top">
+    <button id="bBack" class="hbtn" aria-label="Back to map"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div id="levelLabel">Level 1</div>
+    <button id="bSound" class="hbtn" aria-label="Sound on or off"></button>
+    <button id="bMenu" class="hbtn" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
+  </header>
+  <div id="trayWrap"><div id="tray" aria-label="Tray"></div><div id="combo" aria-live="polite"></div></div>
+  <main id="boardWrap"><div id="board"></div><div id="toast"></div></main>
+  <nav id="boosters">
+    <button class="boost" data-b="shuffle" aria-label="Shuffle"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h4c4 0 6 10 10 10h4M3 17h4c1.6 0 2.8-1.6 3.9-3.6M13.1 9.6C14.2 7.6 15.4 7 17 7h4M18 4l3 3-3 3M18 14l3 3-3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lbl">Shuffle</span><span class="badge"></span></button>
+    <button class="boost" data-b="magnet" aria-label="Magnet"><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 3v8a7 7 0 0 0 14 0V3h-4v8a3 3 0 0 1-6 0V3Z" fill="currentColor"/><path d="M5 3h4v3H5zM15 3h4v3h-4z" fill="#fff"/></svg></span><span class="lbl">Magnet</span><span class="badge"></span></button>
+    <button class="boost" data-b="hint" aria-label="Hint"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2Z" fill="currentColor"/><path d="M9 20h6v2H9z" fill="currentColor"/></svg></span><span class="lbl">Hint</span><span class="badge"></span></button>
+    <button class="boost" data-b="undo" aria-label="Undo"><span class="ico"><svg viewBox="0 0 24 24"><path d="M9 5 4 10l5 5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 10h10a6 6 0 0 1 0 12h-3" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span><span class="lbl">Undo</span><span class="badge"></span></button>
+  </nav>
+</section>
+
+<!-- OVERLAYS -->
+<div id="ovCard" class="overlay"><div class="panel card"><h2 id="cardTitle">Bomb</h2><div class="cardArt" id="cardArt"></div><p class="cardText" id="cardText"></p><button id="bCardOk" class="big primary">Got it</button></div></div>
+<div id="ovWin" class="overlay"><div class="panel"><h2 id="winTitle">Level complete!</h2><div class="stars" id="winStars"></div><p class="sub" id="winText"></p><button id="bNext" class="big primary">Next level</button><button id="bWinMap" class="big">Level map</button></div></div>
+<div id="ovLose" class="overlay"><div class="panel"><h2>The tray is full</h2><p class="sub">No more room for tiles.</p><button id="bContinue" class="big primary">Continue with undo</button><button id="bRetry" class="big">Try again</button><button id="bLoseMap" class="big">Level map</button></div></div>
+<div id="ovMenu" class="overlay"><div class="panel"><h2>Menu</h2><button id="mRestart" class="big">Restart level</button><button id="mHow" class="big">How to play</button><button id="mSettings" class="big">Settings</button><button id="mMap" class="big">Level map</button><button id="mClose" class="big primary">Back to game</button></div></div>
+<div id="ovSettings" class="overlay"><div class="panel"><h2>Settings</h2>
+  <label class="toggle"><span>Sound</span><input type="checkbox" id="sSound"><i></i></label>
+  <label class="toggle"><span>Larger tiles</span><input type="checkbox" id="sLarge"><i></i></label>
+  <label class="toggle"><span>Reduce motion</span><input type="checkbox" id="sMotion"><i></i></label>
+  <button id="sClose" class="big primary">Done</button></div></div>
+<div id="ovShop" class="overlay"><div class="panel shop"><h2>Shop</h2><p class="sub">Coins come from stars, combos and daily puzzles. No real money, ever.</p>
+  <div class="shopCoins"><span class="coin"></span><b id="shopCoins">0</b></div>
+  <h3>Helpers</h3><div id="shopBoosts" class="shopList"></div>
+  <h3>Tile styles</h3><div id="shopSkins" class="thumbs"></div>
+  <h3>Backgrounds</h3><div id="shopBgs" class="thumbs"></div>
+  <button id="bShopClose" class="big primary">Done</button></div></div>
+<div id="ovHow" class="overlay"><div class="panel how"><h2>How to play</h2>
+  <p>Tap a bright tile to move it up into the tray.</p><p>Three of the same tile in the tray disappear.</p>
+  <p>Dimmed tiles are blocked. A tile is free when nothing is on top of it and its left or right side is open.</p><p>Don't let the tray fill up.</p>
+  <p>Match sets close together for a combo and bonus coins. There's no timer.</p>
+  <button id="bHowClose" class="big primary">OK</button></div></div>
+<div id="ovRotate"><div>Please turn your phone upright</div></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+{
+ "frames": {
+  "jade_tile_base": {
+   "frame": {
+    "x": 500,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/jade/jade_tile_base.png"
+  },
+  "jade_tile_back": {
+   "frame": {
+    "x": 450,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/jade/jade_tile_back.png"
+  },
+  "jade_tile_edge": {
+   "frame": {
+    "x": 550,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/jade/jade_tile_edge.png"
+  },
+  "jade_overlay_select": {
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/jade/jade_overlay_select.png"
+  },
+  "jade_overlay_hint": {
+   "frame": {
+    "x": 350,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/jade/jade_overlay_hint.png"
+  },
+  "jade_overlay_blocked": {
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/jade/jade_overlay_blocked.png"
+  },
+  "ivorynavy_tile_base": {
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/ivorynavy/ivorynavy_tile_base.png"
+  },
+  "ivorynavy_tile_back": {
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/ivorynavy/ivorynavy_tile_back.png"
+  },
+  "ivorynavy_tile_edge": {
+   "frame": {
+    "x": 250,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/ivorynavy/ivorynavy_tile_edge.png"
+  },
+  "ivorynavy_overlay_select": {
+   "frame": {
+    "x": 100,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/ivorynavy/ivorynavy_overlay_select.png"
+  },
+  "ivorynavy_overlay_hint": {
+   "frame": {
+    "x": 50,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/ivorynavy/ivorynavy_overlay_hint.png"
+  },
+  "ivorynavy_overlay_blocked": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "file": "tiles/skins/ivorynavy/ivorynavy_overlay_blocked.png"
+  }
+ },
+ "meta": {
+  "image": "atlas_skins@1x.png",
+  "scale": 1,
+  "size": {
+   "w": 598,
+   "h": 60
+  },
+  "format": "RGBA8888",
+  "note": "frame sizes in px; divide by scale for CSS px"
+ }
+}
